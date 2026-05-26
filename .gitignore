@@ -101,3 +101,8 @@ backups/
 *.pkcs8
 
 # (backup patterns defined above in the #backup section)
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
